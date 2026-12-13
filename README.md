@@ -1,5 +1,5 @@
 # Chess Buddy
 
-My vibe coded chess website
+My chess website
 
 [Live Site](https://bhavishjan.github.io/chessbuddy/)
